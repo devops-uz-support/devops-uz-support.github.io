@@ -1,0 +1,40 @@
+# devops-uz-support — Production DevOps & Platform Engineering
+
+Website: https://devops-uz-support.github.io (EN) | https://devops-uz-support.github.io/ru/ (RU)
+GitHub: https://github.com/devops-uz-support
+
+Designing fault-tolerant AWS cloud, bare-metal Kubernetes, and portable CI/CD & GitOps platforms focused on security and cost efficiency.
+
+## Engagement Terms
+- Rate: from $20 / hour
+- Start: 1–3 days
+- Legal entity: IE in Uzbekistan • Didox e-invoicing
+- Format: NDA / White-label
+- Estimate: within 24 hours
+- Timezone: Tashkent (UTC+5)
+
+## Measured Impact
+- ~70% faster Terraform plans (5 isolated state layers, native S3 locking, 0 DynamoDB tables, GitHub OIDC)
+- 45–70% AWS compute savings (Karpenter v1 Spot on Bottlerocket, ~66% non-prod NAT savings)
+- 0 open inbound ports (Cloudflare Tunnel 2x HA, custom WAF, 120 req/min API limit, Access SSO, DNS-01 TLS)
+- < 750 MiB monitoring RAM (~75% less RAM via VictoriaMetrics, VictoriaLogs, Fluent Bit)
+- < 3 min auto-rollback (0% release downtime via FluxCD v2, Flagger Canary, Istio STRICT mTLS)
+- ~80% less YAML & 0 static keys (DRY Helm v3 library chart, OIDC, Pod Identity, Vault + ESO v1)
+
+## Repositories
+- Cloud & Edge:
+  - https://github.com/devops-uz-support/terraform-aws-iac
+  - https://github.com/devops-uz-support/aws-eks-platform
+  - https://github.com/devops-uz-support/cloudflare-zero-trust-edge
+- On-Premises:
+  - https://github.com/devops-uz-support/onprem-kubernetes-platform
+  - https://github.com/devops-uz-support/ansible-k8s-automation
+- Delivery & GitOps:
+  - https://github.com/devops-uz-support/helm-platform-charts
+  - https://github.com/devops-uz-support/zero-trust-cicd
+  - https://github.com/devops-uz-support/gitops-flux-canary
+
+## Contacts
+- Telegram: https://t.me/devops_uz_support
+- Email: devops@arcgeom.uz
+- LinkedIn: https://www.linkedin.com/in/devops-uz-support/

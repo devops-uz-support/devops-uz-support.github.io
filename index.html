@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>devops-uz-support — Production DevOps &amp; Platform Engineering</title>
+  <meta name="description" content="Production DevOps &amp; Platform Engineering portfolio (AWS, Terraform, Kubernetes, Cloudflare Zero Trust, Ansible, CI/CD, GitOps) and subcontracting in Uzbekistan: IE, Didox e-invoicing, NDA / White-label, from $20/hour." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://devops-uz-support.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://devops-uz-support.github.io/" />
+  <link rel="alternate" hreflang="ru" href="https://devops-uz-support.github.io/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://devops-uz-support.github.io/" />
+  <meta property="og:title" content="devops-uz-support — Production DevOps &amp; Platform Engineering" />
+  <meta property="og:description" content="Production DevOps &amp; Platform Engineering portfolio (AWS, Terraform, Kubernetes, Cloudflare Zero Trust, Ansible, CI/CD, GitOps) and subcontracting in Uzbekistan: IE, Didox e-invoicing, NDA / White-label, from $20/hour." />
+  <meta property="og:url" content="https://devops-uz-support.github.io/" />
+  <meta property="og:site_name" content="devops-uz-support" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light"){document.documentElement.dataset.theme=t}}catch(e){}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Nick Zhukov", "alternateName": "devops-uz-support", "jobTitle": "Senior DevOps Engineer / Infrastructure Architect", "url": "https://devops-uz-support.github.io/", "sameAs": ["https://github.com/devops-uz-support", "https://www.linkedin.com/in/devops-uz-support/"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why keep every project in its own repository?", "acceptedAnswer": {"@type": "Answer", "text": "Separate repositories mirror real-world ownership — each has its own Git history, MIT license, and GitHub topics (cloud, on-prem, delivery), so teams can audit or adopt any component independently."}}, {"@type": "Question", "name": "What kind of engagements do you take on?", "acceptedAnswer": {"@type": "Answer", "text": "Architecture design and reviews, AWS & EKS FinOps optimization, on-premises Kubernetes clusters, Zero-Trust edge security, and end-to-end CI/CD & GitOps — available for subcontracting, consulting, and Senior Platform / SRE roles."}}, {"@type": "Question", "name": "Can individual blueprints be adopted incrementally?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each repository stands alone — adopt layered Terraform, DRY Helm charts, Cloudflare Zero Trust, or Ansible hardening without replacing your entire stack."}}, {"@type": "Question", "name": "How does subcontracting work and what is the rate?", "acceptedAnswer": {"@type": "Answer", "text": "Registered IE in Uzbekistan with formal contracts, completion acts, Didox e-invoicing, NDA, and white-label delivery. Rate starts from $20/hour (fixed milestone or retainer available), onboarding in 1–3 days."}}]}]}</script>
+</head>
+<body>
+  <div id="top" class="app-shell">
+    <!-- Desktop Sticky Floating Glass Sidebar -->
+    <aside class="sidebar-glass desktop-sidebar">
+      
+    <div class="sidebar-inner">
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <a href="#top" class="sidebar-brand">
+          <div class="brand-logo-box"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true" style="flex-shrink:0"><defs><linearGradient id="logo-g" x1="6" y1="4" x2="26" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#4bb4e6"/><stop offset="1" stop-color="#183d57"/></linearGradient></defs><path d="M16 2.5 L27.5 9 L27.5 23 L16 29.5 L4.5 23 L4.5 9 Z" fill="url(#logo-g)"/><path d="M16 2.5 L16 12 M4.5 9 L16 12 L27.5 9 M16 12 L9 26 M16 12 L23 26" stroke="#f0f6fa" stroke-opacity="0.4" stroke-width="1"/><path d="M8 21.5 A 9.5 9.5 0 0 1 24 21.5" stroke="#f0f6fa" stroke-opacity="0.95" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></div>
+          <div style="min-width:0">
+            <p class="brand-title">devops-<span>uz</span>-support</p>
+            <p class="brand-sub">DevOps · Platform</p>
+          </div>
+        </a>
+        <nav class="sidebar-nav">
+          <div>
+            <p class="nav-group-label">Portfolio</p>
+            <ul class="nav-list">
+              <li><a href="#projects" class="nav-link is-active"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg><span>Repositories</span></span></a></li>
+              <li><a href="#impact" class="nav-link"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>Impact</span></span></a></li>
+              <li><a href="#architecture" class="nav-link"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Architecture</span></span></a></li>
+              <li><a href="#stack" class="nav-link"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg><span>Tech Stack</span></span><span class="nav-badge">6</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="nav-group-label">Subcontracting</p>
+            <ul class="nav-list">
+              <li><a href="#tasks" class="nav-link"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg><span>Scope</span></span></a></li>
+              <li><a href="#terms" class="nav-link"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg><span>Terms</span></span></a></li>
+              <li><a href="#devops-contacts" class="nav-link"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Contacts</span></span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="nav-group-label">Profile</p>
+            <ul class="nav-list">
+              <li><a href="https://github.com/devops-uz-support" class="nav-link" target="_blank" rel="noopener noreferrer"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>GitHub Profile</span></span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="sidebar-status-card">
+        <div class="status-row"><span class="pulse-dot" aria-hidden="true"></span><span>from $20 / hour · 1–3 days</span></div>
+        <p class="status-sub">IE in Uzbekistan • Didox</p>
+        <div class="status-bar"><div class="status-bar-fill"></div></div>
+      </div>
+    </div>
+    </aside>
+
+    <!-- Mobile Sticky Top Bar -->
+    <header class="topbar-pill mobile-topbar">
+      <div class="mobile-brand-row">
+        <button id="open-drawer-btn" type="button" class="icon-btn-mobile" aria-label="Open menu">
+          <svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+        <a href="#top" class="mobile-brand-link">
+          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true" style="flex-shrink:0"><defs><linearGradient id="logo-g" x1="6" y1="4" x2="26" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#4bb4e6"/><stop offset="1" stop-color="#183d57"/></linearGradient></defs><path d="M16 2.5 L27.5 9 L27.5 23 L16 29.5 L4.5 23 L4.5 9 Z" fill="url(#logo-g)"/><path d="M16 2.5 L16 12 M4.5 9 L16 12 L27.5 9 M16 12 L9 26 M16 12 L23 26" stroke="#f0f6fa" stroke-opacity="0.4" stroke-width="1"/><path d="M8 21.5 A 9.5 9.5 0 0 1 24 21.5" stroke="#f0f6fa" stroke-opacity="0.95" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+          <span>devops-<span>uz</span>-support</span>
+        </a>
+      </div>
+      <div class="topbar-actions-mobile">
+        <a href="ru/" hreflang="ru" lang="ru" class="topbar-pill lang-pill" aria-label="Switch to Russian">
+          <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>RU</span>
+        </a>
+        <button type="button" data-theme-toggle class="topbar-pill pill-icon-btn" aria-label="Theme">
+          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Glass Slide-Over Drawer -->
+    <div id="mobile-drawer" class="drawer-overlay is-hidden" aria-hidden="true">
+      <div id="drawer-backdrop" class="drawer-backdrop"></div>
+      <aside class="sidebar-glass drawer-panel">
+        <button id="close-drawer-btn" type="button" class="drawer-close" aria-label="Close menu">
+          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+        <div style="flex:1;padding-right:8px">
+          
+    <div class="sidebar-inner">
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <a href="#top" class="sidebar-brand" data-drawer-link>
+          <div class="brand-logo-box"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true" style="flex-shrink:0"><defs><linearGradient id="logo-g" x1="6" y1="4" x2="26" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#4bb4e6"/><stop offset="1" stop-color="#183d57"/></linearGradient></defs><path d="M16 2.5 L27.5 9 L27.5 23 L16 29.5 L4.5 23 L4.5 9 Z" fill="url(#logo-g)"/><path d="M16 2.5 L16 12 M4.5 9 L16 12 L27.5 9 M16 12 L9 26 M16 12 L23 26" stroke="#f0f6fa" stroke-opacity="0.4" stroke-width="1"/><path d="M8 21.5 A 9.5 9.5 0 0 1 24 21.5" stroke="#f0f6fa" stroke-opacity="0.95" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></div>
+          <div style="min-width:0">
+            <p class="brand-title">devops-<span>uz</span>-support</p>
+            <p class="brand-sub">DevOps · Platform</p>
+          </div>
+        </a>
+        <nav class="sidebar-nav">
+          <div>
+            <p class="nav-group-label">Portfolio</p>
+            <ul class="nav-list">
+              <li><a href="#projects" class="nav-link is-active" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg><span>Repositories</span></span></a></li>
+              <li><a href="#impact" class="nav-link" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>Impact</span></span></a></li>
+              <li><a href="#architecture" class="nav-link" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Architecture</span></span></a></li>
+              <li><a href="#stack" class="nav-link" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg><span>Tech Stack</span></span><span class="nav-badge">6</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="nav-group-label">Subcontracting</p>
+            <ul class="nav-list">
+              <li><a href="#tasks" class="nav-link" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg><span>Scope</span></span></a></li>
+              <li><a href="#terms" class="nav-link" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg><span>Terms</span></span></a></li>
+              <li><a href="#devops-contacts" class="nav-link" data-drawer-link><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Contacts</span></span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="nav-group-label">Profile</p>
+            <ul class="nav-list">
+              <li><a href="https://github.com/devops-uz-support" class="nav-link" data-drawer-link target="_blank" rel="noopener noreferrer"><span class="nav-link-main"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>GitHub Profile</span></span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="sidebar-status-card">
+        <div class="status-row"><span class="pulse-dot" aria-hidden="true"></span><span>from $20 / hour · 1–3 days</span></div>
+        <p class="status-sub">IE in Uzbekistan • Didox</p>
+        <div class="status-bar"><div class="status-bar-fill"></div></div>
+      </div>
+    </div>
+        </div>
+        <a href="https://github.com/devops-uz-support" target="_blank" rel="noopener noreferrer" class="drawer-cta" data-drawer-link>
+          <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>github.com/devops-uz-support</span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        </a>
+      </aside>
+    </div>
+
+    <!-- Main Right Column -->
+    <div class="main-column">
+      <!-- Desktop Floating Top Bar -->
+      <div class="desktop-topbar">
+        <div id="search-wrap" class="search-wrap">
+          <div class="topbar-pill search-box">
+            <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="repo-search" type="text" class="search-input" placeholder="Search repositories &amp; stack…" aria-label="Search repositories &amp; stack…" autocomplete="off" />
+            <kbd class="search-kbd">⌘K</kbd>
+          </div>
+          <div id="search-dropdown" class="search-dropdown hidden"></div>
+        </div>
+
+        <div class="topbar-utilities">
+          <a href="https://github.com/devops-uz-support" target="_blank" rel="noopener noreferrer" class="topbar-pill pill-link">
+            <svg class="ico text-sky" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+            <span>github.com/devops-uz-support</span>
+            <svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </a>
+          <a href="#devops-contacts" class="topbar-pill pill-icon-btn" aria-label="Contacts">
+            <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </a>
+          <button type="button" data-theme-toggle class="topbar-pill pill-icon-btn" aria-label="Theme">
+            <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+          <a href="ru/" hreflang="ru" lang="ru" class="topbar-pill lang-pill" aria-label="Switch to Russian">
+            <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>RU</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Rounded Frosted Workspace Panel -->
+      <div class="workspace-panel">
+        <main class="workspace-content">
+          <!-- 1. Hero -->
+          <section class="hero-section">
+            <span class="eyebrow-pill"><span class="eyebrow-dot" aria-hidden="true"></span>Production DevOps &amp; Platform Engineering</span>
+            <div class="glass-card hero-card reveal is-visible">
+              <div class="hero-grid">
+                <div style="min-width:0">
+                  <h1 class="hero-title">DevOps &amp; Platform Engineering for Your IT Projects</h1>
+                  <p class="hero-subtitle">Designing fault-tolerant AWS cloud and on-premises infrastructure, Kubernetes platforms, and portable CI/CD &amp; GitOps pipelines focused on security and cost efficiency. Explore live repositories from github.com/devops-uz-support and engagement terms below.</p>
+                  <div class="hero-badges"><span class="glass-tile hero-badge"><svg class="ico text-accent" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>AWS &amp; Bare-Metal K8s</span></span>
+<span class="glass-tile hero-badge"><svg class="ico text-accent" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Terraform &amp; Ansible IaC</span></span>
+<span class="glass-tile hero-badge"><svg class="ico text-accent" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Zero-Trust CI/CD &amp; GitOps</span></span></div>
+                  <div class="hero-actions">
+                    <button id="hero-contact-btn" type="button" class="btn-primary" data-reveal-contacts data-scroll-contacts>
+                      <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Message on Telegram</span>
+                    </button>
+                    <a href="#projects" class="btn-secondary">
+                      <span>Browse Repositories</span><svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+                    </a>
+                  </div>
+                </div>
+                <div class="glass-tile summary-tile">
+                  <p class="summary-heading">Engagement Overview</p>
+                  <dl class="summary-list"><div class="summary-row"><dt>Rate</dt><dd>from $20 / hour</dd></div>
+<div class="summary-row"><dt>Start</dt><dd>1–3 days</dd></div>
+<div class="summary-row"><dt>Entity</dt><dd>IE in Uzbekistan • Didox</dd></div>
+<div class="summary-row"><dt>Format</dt><dd>NDA / White-label</dd></div>
+<div class="summary-row"><dt>Estimate</dt><dd>Within 24 hours</dd></div></dl>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 2. Measured Impact KPI Bento Grid -->
+          <section id="impact" class="section-block">
+            <div>
+              <h2 class="section-title">Measured Impact</h2>
+              <p class="section-desc">Key engineering outcomes from production blueprints in the devops-uz-support portfolio.</p>
+            </div>
+            <div class="kpi-grid"><div class="glass-card kpi-card reveal">
+          <div class="card-top-row">
+            <span class="icon-box"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>
+            <span class="metric-pill">0 DynamoDB</span>
+          </div>
+          <div>
+            <p class="kpi-value">~70%</p>
+            <p class="kpi-title">Faster Terraform plans</p>
+            <p class="kpi-detail">5 isolated state layers · native S3 locking · GitHub OIDC</p>
+          </div>
+        </div>
+<div class="glass-card kpi-card reveal">
+          <div class="card-top-row">
+            <span class="icon-box"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <span class="metric-pill">~66% on NAT</span>
+          </div>
+          <div>
+            <p class="kpi-value">45–70%</p>
+            <p class="kpi-title">AWS Compute savings</p>
+            <p class="kpi-detail">Karpenter v1 Spot on Bottlerocket with node consolidation</p>
+          </div>
+        </div>
+<div class="glass-card kpi-card reveal">
+          <div class="card-top-row">
+            <span class="icon-box"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+            <span class="metric-pill">120 req/min</span>
+          </div>
+          <div>
+            <p class="kpi-value">0</p>
+            <p class="kpi-title">Open inbound ports</p>
+            <p class="kpi-detail">Cloudflare Tunnel (2x HA) · WAF · Access SSO · DNS-01 TLS</p>
+          </div>
+        </div>
+<div class="glass-card kpi-card reveal">
+          <div class="card-top-row">
+            <span class="icon-box"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></span>
+            <span class="metric-pill">−75% RAM</span>
+          </div>
+          <div>
+            <p class="kpi-value">&lt; 750 MiB</p>
+            <p class="kpi-title">Monitoring RAM</p>
+            <p class="kpi-detail">VictoriaMetrics + VictoriaLogs + Fluent Bit for bare-metal</p>
+          </div>
+        </div>
+<div class="glass-card kpi-card reveal">
+          <div class="card-top-row">
+            <span class="icon-box"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>
+            <span class="metric-pill">0% downtime</span>
+          </div>
+          <div>
+            <p class="kpi-value">&lt; 3 min</p>
+            <p class="kpi-title">Auto-rollback</p>
+            <p class="kpi-detail">FluxCD v2 + Flagger Canary + Istio STRICT mTLS</p>
+          </div>
+        </div>
+<div class="glass-card kpi-card reveal">
+          <div class="card-top-row">
+            <span class="icon-box"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span>
+            <span class="metric-pill">0 static keys</span>
+          </div>
+          <div>
+            <p class="kpi-value">~80%</p>
+            <p class="kpi-title">Less YAML &amp; secrets</p>
+            <p class="kpi-detail">DRY Helm Library chart + OIDC / Pod Identity / Vault + ESO</p>
+          </div>
+        </div></div>
+          </section>
+
+          <!-- 3. GitHub Portfolio Repositories -->
+          <section id="projects" class="section-block">
+            <div class="projects-header">
+              <div>
+                <h2 class="section-title">GitHub Portfolio</h2>
+                <p class="section-desc">Standalone repositories across 3 tracks: AWS Cloud &amp; Edge, On-Premises Bare-Metal, and Delivery &amp; GitOps.</p>
+                <a href="https://github.com/devops-uz-support" target="_blank" rel="noopener noreferrer" class="inline-accent-link">
+                  <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>All repositories on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+              </div>
+              <div class="segmented-track" role="tablist" aria-label="GitHub Portfolio">
+                <button type="button" role="tab" data-track-tab="all" aria-selected="true" class="track-tab is-active"><span>All</span><span class="track-count">8</span></button>
+<button type="button" role="tab" data-track-tab="cloud" aria-selected="false" class="track-tab"><span>Cloud &amp; Edge</span><span class="track-count">3</span></button>
+<button type="button" role="tab" data-track-tab="onprem" aria-selected="false" class="track-tab"><span>On-Premises</span><span class="track-count">2</span></button>
+<button type="button" role="tab" data-track-tab="delivery" aria-selected="false" class="track-tab"><span>Delivery &amp; GitOps</span><span class="track-count">3</span></button>
+              </div>
+            </div>
+            <div class="projects-grid">
+        <article class="glass-card repo-card reveal" data-repo-card data-track="cloud" data-slug="terraform-aws-iac" data-track-label="Cloud &amp; Edge" data-summary="5 isolated state layers, native S3 locking with 0 DynamoDB tables, KMS encryption, GitHub OIDC PR checks, and drift detection." data-stack="Terraform 1.10+ AWS VPC / EKS / RDS S3 Locking KMS TFLint" data-url="https://github.com/devops-uz-support/terraform-aws-iac">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/terraform-aws-iac" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">terraform-aws-iac</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">Cloud &amp; Edge</p>
+                </div>
+              </div>
+              <span class="metric-pill">~70% faster plans</span>
+            </div>
+            <p class="repo-summary">5 isolated state layers, native S3 locking with 0 DynamoDB tables, KMS encryption, GitHub OIDC PR checks, and drift detection.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">5 state layers</span><span class="glass-tile highlight-chip">0 DynamoDB tables</span><span class="glass-tile highlight-chip">GitHub OIDC</span></div>
+            <div class="stack-row"><span class="stack-chip">Terraform 1.10+</span><span class="stack-chip">AWS VPC / EKS / RDS</span><span class="stack-chip">S3 Locking</span><span class="stack-chip">KMS</span><span class="stack-chip">TFLint</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/terraform-aws-iac" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="cloud" data-slug="aws-eks-platform" data-track-label="Cloud &amp; Edge" data-summary="Karpenter v1 on Bottlerocket with IMDSv2, Pod Identity + Secrets Manager ESO, WAFv2 ALB Ingress, and Graviton Multi-AZ RDS." data-stack="AWS EKS Karpenter v1 Bottlerocket ALB + WAFv2 ESO Graviton RDS" data-url="https://github.com/devops-uz-support/aws-eks-platform">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/aws-eks-platform" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">aws-eks-platform</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">Cloud &amp; Edge</p>
+                </div>
+              </div>
+              <span class="metric-pill">45–70% Spot savings</span>
+            </div>
+            <p class="repo-summary">Karpenter v1 on Bottlerocket with IMDSv2, Pod Identity + Secrets Manager ESO, WAFv2 ALB Ingress, and Graviton Multi-AZ RDS.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">~66% on NAT</span><span class="glass-tile highlight-chip">RTO ~1–2 min</span><span class="glass-tile highlight-chip">Pod Identity</span></div>
+            <div class="stack-row"><span class="stack-chip">AWS EKS</span><span class="stack-chip">Karpenter v1</span><span class="stack-chip">Bottlerocket</span><span class="stack-chip">ALB + WAFv2</span><span class="stack-chip">ESO</span><span class="stack-chip">Graviton RDS</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/aws-eks-platform" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="cloud" data-slug="cloudflare-zero-trust-edge" data-track-label="Cloud &amp; Edge" data-summary="Terraform-managed Cloudflare Tunnel (2x HA), custom WAF &amp; rate limits, Access SSO, NetworkPolicy, and DNS-01 TLS." data-stack="Cloudflare Tunnel Terraform WAF Access SSO NetworkPolicy DNS-01 TLS" data-url="https://github.com/devops-uz-support/cloudflare-zero-trust-edge">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">cloudflare-zero-trust-edge</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">Cloud &amp; Edge</p>
+                </div>
+              </div>
+              <span class="metric-pill">0 open ports</span>
+            </div>
+            <p class="repo-summary">Terraform-managed Cloudflare Tunnel (2x HA), custom WAF &amp; rate limits, Access SSO, NetworkPolicy, and DNS-01 TLS.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">2x HA tunnel</span><span class="glass-tile highlight-chip">120 req/min</span><span class="glass-tile highlight-chip">Access SSO</span></div>
+            <div class="stack-row"><span class="stack-chip">Cloudflare Tunnel</span><span class="stack-chip">Terraform</span><span class="stack-chip">WAF</span><span class="stack-chip">Access SSO</span><span class="stack-chip">NetworkPolicy</span><span class="stack-chip">DNS-01 TLS</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="onprem" data-slug="onprem-kubernetes-platform" data-track-label="On-Premises" data-summary="Role-isolated bare-metal Kubernetes with 3-tier PriorityClass, quotas, PDB, Vault + ESO, and lean VictoriaMetrics/VictoriaLogs." data-stack="Bare-Metal K8s HashiCorp Vault ESO v1 VictoriaMetrics VictoriaLogs Fluent Bit" data-url="https://github.com/devops-uz-support/onprem-kubernetes-platform">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/onprem-kubernetes-platform" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">onprem-kubernetes-platform</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">On-Premises</p>
+                </div>
+              </div>
+              <span class="metric-pill">&lt; 750 MiB RAM</span>
+            </div>
+            <p class="repo-summary">Role-isolated bare-metal Kubernetes with 3-tier PriorityClass, quotas, PDB, Vault + ESO, and lean VictoriaMetrics/VictoriaLogs.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">~75% less RAM</span><span class="glass-tile highlight-chip">3 PriorityClass</span><span class="glass-tile highlight-chip">Vault + ESO</span></div>
+            <div class="stack-row"><span class="stack-chip">Bare-Metal K8s</span><span class="stack-chip">HashiCorp Vault</span><span class="stack-chip">ESO v1</span><span class="stack-chip">VictoriaMetrics</span><span class="stack-chip">VictoriaLogs</span><span class="stack-chip">Fluent Bit</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/onprem-kubernetes-platform" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="onprem" data-slug="ansible-k8s-automation" data-track-label="On-Premises" data-summary="Dual-network Kubespray inventory, Calico BGP without encapsulation (1500 MTU), IPVS, split-horizon DNS, hardening roles, and Semaphore UI." data-stack="Ansible Kubespray Calico BGP IPVS NodeLocalDNS Semaphore UI" data-url="https://github.com/devops-uz-support/ansible-k8s-automation">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/ansible-k8s-automation" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">ansible-k8s-automation</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">On-Premises</p>
+                </div>
+              </div>
+              <span class="metric-pill">~2 min scale-out</span>
+            </div>
+            <p class="repo-summary">Dual-network Kubespray inventory, Calico BGP without encapsulation (1500 MTU), IPVS, split-horizon DNS, hardening roles, and Semaphore UI.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">1500 MTU BGP</span><span class="glass-tile highlight-chip">100% idempotent</span><span class="glass-tile highlight-chip">Semaphore UI</span></div>
+            <div class="stack-row"><span class="stack-chip">Ansible</span><span class="stack-chip">Kubespray</span><span class="stack-chip">Calico BGP</span><span class="stack-chip">IPVS</span><span class="stack-chip">NodeLocalDNS</span><span class="stack-chip">Semaphore UI</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/ansible-k8s-automation" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="delivery" data-slug="helm-platform-charts" data-track-label="Delivery &amp; GitOps" data-summary="Reusable DRY Helm v3 library chart with domain-layered overlays, restricted security defaults, and immutable OCI publishing." data-stack="Helm v3 Library OCI Registry Pod Security helm-unittest" data-url="https://github.com/devops-uz-support/helm-platform-charts">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/helm-platform-charts" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">helm-platform-charts</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">Delivery &amp; GitOps</p>
+                </div>
+              </div>
+              <span class="metric-pill">~80% less YAML</span>
+            </div>
+            <p class="repo-summary">Reusable DRY Helm v3 library chart with domain-layered overlays, restricted security defaults, and immutable OCI publishing.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">&lt; 5s offline lint</span><span class="glass-tile highlight-chip">100% restricted</span><span class="glass-tile highlight-chip">OCI Helm</span></div>
+            <div class="stack-row"><span class="stack-chip">Helm v3 Library</span><span class="stack-chip">OCI Registry</span><span class="stack-chip">Pod Security</span><span class="stack-chip">helm-unittest</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/helm-platform-charts" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="delivery" data-slug="zero-trust-cicd" data-track-label="Delivery &amp; GitOps" data-summary="4-stage path-scoped GitLab CI DAG with remote isolated BuildKit, Trivy CVE scans, and immutable OCI Helm charts." data-stack="GitLab CI DAG BuildKit Trivy OCI Artifacts NetworkPolicy" data-url="https://github.com/devops-uz-support/zero-trust-cicd">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/zero-trust-cicd" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">zero-trust-cicd</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">Delivery &amp; GitOps</p>
+                </div>
+              </div>
+              <span class="metric-pill">~60% faster builds</span>
+            </div>
+            <p class="repo-summary">4-stage path-scoped GitLab CI DAG with remote isolated BuildKit, Trivy CVE scans, and immutable OCI Helm charts.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">0 privileged pods</span><span class="glass-tile highlight-chip">0 GitOps keys</span><span class="glass-tile highlight-chip">Trivy CVE</span></div>
+            <div class="stack-row"><span class="stack-chip">GitLab CI DAG</span><span class="stack-chip">BuildKit</span><span class="stack-chip">Trivy</span><span class="stack-chip">OCI Artifacts</span><span class="stack-chip">NetworkPolicy</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/zero-trust-cicd" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article>
+
+        <article class="glass-card repo-card reveal" data-repo-card data-track="delivery" data-slug="gitops-flux-canary" data-track-label="Delivery &amp; GitOps" data-summary="Single-branch FluxCD v2 with dev-only Image Automation, 4-eyes prod PRs, Istio STRICT mTLS, and Flagger canary rollouts." data-stack="FluxCD v2 Istio mTLS Flagger Canary VictoriaMetrics GitOps" data-url="https://github.com/devops-uz-support/gitops-flux-canary">
+          <div>
+            <div class="card-top-row">
+              <div class="repo-header-left">
+                <span class="icon-box icon-box-sm"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span>
+                <div style="min-width:0">
+                  <a href="https://github.com/devops-uz-support/gitops-flux-canary" target="_blank" rel="noopener noreferrer" class="repo-title-link">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">gitops-flux-canary</span>
+                    <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                  </a>
+                  <p class="repo-track-label">Delivery &amp; GitOps</p>
+                </div>
+              </div>
+              <span class="metric-pill">&lt; 3 min rollback</span>
+            </div>
+            <p class="repo-summary">Single-branch FluxCD v2 with dev-only Image Automation, 4-eyes prod PRs, Istio STRICT mTLS, and Flagger canary rollouts.</p>
+            <div class="chip-row"><span class="glass-tile highlight-chip">0% downtime</span><span class="glass-tile highlight-chip">1 trunk branch</span><span class="glass-tile highlight-chip">Istio STRICT mTLS</span></div>
+            <div class="stack-row"><span class="stack-chip">FluxCD v2</span><span class="stack-chip">Istio mTLS</span><span class="stack-chip">Flagger Canary</span><span class="stack-chip">VictoriaMetrics</span><span class="stack-chip">GitOps</span></div>
+          </div>
+          <div class="repo-footer">
+            <div class="repo-footer-links">
+              <a href="https://github.com/devops-uz-support/gitops-flux-canary" target="_blank" rel="noopener noreferrer" class="repo-action-primary"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>Open on GitHub</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              
+            </div>
+            <button type="button" class="repo-discuss-btn" data-reveal-contacts data-scroll-contacts><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss</span></button>
+          </div>
+        </article></div>
+            <div class="glass-card profile-banner reveal">
+              <div style="min-width:0">
+                <p class="profile-banner-title">Full catalog &amp; architecture diagrams on GitHub</p>
+                <p class="profile-banner-sub">Each repository stands alone with its own Git history, MIT license, and topic tags (cloud, on-prem, delivery).</p>
+              </div>
+              <a href="https://github.com/devops-uz-support" target="_blank" rel="noopener noreferrer" class="btn-primary btn-primary-sm">
+                <svg class="ico" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>github.com/devops-uz-support</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+            </div>
+          </section>
+
+          <!-- 4. Architecture & Zero-Trust Security -->
+          <section id="architecture" class="section-block">
+            <div>
+              <h2 class="section-title">Architecture &amp; Zero-Trust Security</h2>
+              <p class="section-desc">Infrastructure provisioning is strictly separated, while the delivery track stays 100% portable across AWS and On-Premises.</p>
+            </div>
+            <div class="two-col-grid">
+              <div class="glass-card arch-card reveal">
+                <div class="steps-list"><div class="glass-tile step-tile">
+          <span class="step-num">01</span>
+          <div style="min-width:0">
+            <h3 class="step-title">Foundation</h3>
+            <p class="step-detail">AWS via Terraform (cloud) or bare-metal Linux via Ansible &amp; Kubespray (on-prem).</p>
+          </div>
+        </div>
+<div class="glass-tile step-tile">
+          <span class="step-num">02</span>
+          <div style="min-width:0">
+            <h3 class="step-title">Edge Perimeter</h3>
+            <p class="step-detail">AWS ALB + WAFv2 or outbound-only Cloudflare Tunnels with 0 open inbound ports.</p>
+          </div>
+        </div>
+<div class="glass-tile step-tile">
+          <span class="step-num">03</span>
+          <div style="min-width:0">
+            <h3 class="step-title">Build &amp; Scan</h3>
+            <p class="step-detail">DRY Helm library chart and Zero-Trust CI/CD producing immutable OCI artifacts.</p>
+          </div>
+        </div>
+<div class="glass-tile step-tile">
+          <span class="step-num">04</span>
+          <div style="min-width:0">
+            <h3 class="step-title">Safe Delivery</h3>
+            <p class="step-detail">FluxCD v2 reconciles continuously while Flagger + Istio guard every release.</p>
+          </div>
+        </div></div>
+              </div>
+              <div class="glass-card arch-card reveal">
+                <div class="sec-heading"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Security Guarantees</span></div>
+                <div class="sec-grid"><div class="glass-tile sec-tile"><p class="sec-tile-title">0 static cloud keys</p><p class="sec-tile-detail">GitHub OIDC for CI/CD, EKS Pod Identity, and automated RDS password rotation.</p></div>
+<div class="glass-tile sec-tile"><p class="sec-tile-title">0 open inbound ports</p><p class="sec-tile-detail">Outbound-only Cloudflare Tunnels hide origin IPs (80/443 closed).</p></div>
+<div class="glass-tile sec-tile"><p class="sec-tile-title">Strictly isolated tiers</p><p class="sec-tile-detail">DB subnets without internet routes, NoSchedule taints, and NetworkPolicy.</p></div>
+<div class="glass-tile sec-tile"><p class="sec-tile-title">Dynamic secret sync</p><p class="sec-tile-detail">HashiCorp Vault and AWS Secrets Manager via External Secrets Operator v1.</p></div>
+<div class="glass-tile sec-tile"><p class="sec-tile-title">Zero-Trust CI/CD</p><p class="sec-tile-detail">CI holds zero GitOps write keys; immutable OCI charts scanned by Trivy.</p></div>
+<div class="glass-tile sec-tile"><p class="sec-tile-title">&lt; 3 min auto-rollback</p><p class="sec-tile-detail">Flagger monitors Istio Golden Signals in VictoriaMetrics.</p></div></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 5. Tech Stack -->
+          <section id="stack" class="section-block">
+            <div>
+              <h2 class="section-title">Technology Stack</h2>
+              <p class="section-desc">Core tools powering production blueprints and client engagements.</p>
+            </div>
+            <div class="stack-grid"><div class="glass-card stack-card reveal">
+          <h3 class="stack-card-title">AWS &amp; FinOps</h3>
+          <div class="stack-pill-list"><span class="glass-tile stack-pill">EKS (API mode)</span><span class="glass-tile stack-pill">VPC</span><span class="glass-tile stack-pill">Multi-AZ RDS</span><span class="glass-tile stack-pill">Karpenter v1</span><span class="glass-tile stack-pill">Bottlerocket</span><span class="glass-tile stack-pill">ALB</span><span class="glass-tile stack-pill">WAFv2</span></div>
+        </div>
+<div class="glass-card stack-card reveal">
+          <h3 class="stack-card-title">IaC &amp; Edge</h3>
+          <div class="stack-pill-list"><span class="glass-tile stack-pill">Terraform 1.10+</span><span class="glass-tile stack-pill">S3 Locking</span><span class="glass-tile stack-pill">TFLint</span><span class="glass-tile stack-pill">Cloudflare Tunnel</span><span class="glass-tile stack-pill">WAF</span><span class="glass-tile stack-pill">Access SSO</span></div>
+        </div>
+<div class="glass-card stack-card reveal">
+          <h3 class="stack-card-title">Bare-Metal &amp; Net</h3>
+          <div class="stack-pill-list"><span class="glass-tile stack-pill">Ansible</span><span class="glass-tile stack-pill">Kubespray</span><span class="glass-tile stack-pill">Semaphore UI</span><span class="glass-tile stack-pill">Calico BGP</span><span class="glass-tile stack-pill">IPVS</span><span class="glass-tile stack-pill">NodeLocalDNS</span></div>
+        </div>
+<div class="glass-card stack-card reveal">
+          <h3 class="stack-card-title">CI/CD &amp; Packaging</h3>
+          <div class="stack-pill-list"><span class="glass-tile stack-pill">Helm v3 (Library / OCI)</span><span class="glass-tile stack-pill">BuildKit</span><span class="glass-tile stack-pill">GitLab CI</span><span class="glass-tile stack-pill">GitHub Actions</span><span class="glass-tile stack-pill">Trivy</span></div>
+        </div>
+<div class="glass-card stack-card reveal">
+          <h3 class="stack-card-title">GitOps &amp; Mesh</h3>
+          <div class="stack-pill-list"><span class="glass-tile stack-pill">FluxCD v2</span><span class="glass-tile stack-pill">Image Automation</span><span class="glass-tile stack-pill">Istio STRICT mTLS</span><span class="glass-tile stack-pill">Flagger</span></div>
+        </div>
+<div class="glass-card stack-card reveal">
+          <h3 class="stack-card-title">Secrets &amp; Obs</h3>
+          <div class="stack-pill-list"><span class="glass-tile stack-pill">Vault</span><span class="glass-tile stack-pill">AWS Secrets Manager</span><span class="glass-tile stack-pill">ESO v1</span><span class="glass-tile stack-pill">VictoriaMetrics</span><span class="glass-tile stack-pill">VictoriaLogs</span><span class="glass-tile stack-pill">Grafana</span></div>
+        </div></div>
+          </section>
+
+          <!-- 6. Subcontracting Tasks -->
+          <section id="tasks" class="section-block">
+            <h2 class="section-title">What I Deliver on Subcontract</h2>
+            <div class="cards-2-grid"><div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg></div>
+          <h3 class="info-card-title">Infrastructure &amp; Provisioning</h3>
+          <p class="info-card-desc">Resilient environments on client bare-metal data centers and AWS cloud — fully codified with Terraform and Ansible for reproducibility and clean handover.</p>
+        </div>
+<div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></div>
+          <h3 class="info-card-title">CI/CD &amp; Automation</h3>
+          <p class="info-card-desc">GitLab CI and GitHub Actions pipelines with isolated environments (dev / stage / prod), automated security gates, and zero-downtime releases.</p>
+        </div>
+<div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3 class="info-card-title">Monitoring, Logs &amp; Security</h3>
+          <p class="info-card-desc">VictoriaMetrics / Prometheus, Grafana, VictoriaLogs, alerting, HashiCorp Vault, and automated backup verification.</p>
+        </div>
+<div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg></div>
+          <h3 class="info-card-title">Handover &amp; Documentation</h3>
+          <p class="info-card-desc">Architecture diagrams, runbooks, and operational docs ready for the client&#x27;s internal team so you can sign off milestones smoothly.</p>
+        </div></div>
+          </section>
+
+          <!-- 7. Subcontracting Terms -->
+          <section id="terms" class="section-block">
+            <h2 class="section-title">Subcontracting Terms</h2>
+            <div class="cards-2-grid"><div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></svg></div>
+          <h3 class="info-card-title">Official &amp; Transparent</h3>
+          <p class="info-card-desc">Contracting through a registered IE in Uzbekistan — formal agreements, completion acts, and Didox e-invoicing with clean accounting.</p>
+        </div>
+<div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h3 class="info-card-title">NDA &amp; White-Label</h3>
+          <p class="info-card-desc">NDA signed before receiving access. Available to work under your brand or directly alongside the client&#x27;s engineering team.</p>
+        </div>
+<div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></div>
+          <h3 class="info-card-title">Flexible Billing</h3>
+          <p class="info-card-desc">From $20/hour depending on scope and urgency. Fixed-price milestones, hourly billing, or monthly retainer.</p>
+        </div>
+<div class="glass-card info-card reveal">
+          <div class="icon-box"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></div>
+          <h3 class="info-card-title">Fast Onboarding</h3>
+          <p class="info-card-desc">Ready to join within 1–3 days — without months of recruiting a full-time Senior engineer for a single contract.</p>
+        </div></div>
+          </section>
+
+          <!-- 8. Individual Approach -->
+          <section class="section-block">
+            <div class="glass-card approach-card reveal">
+              <span class="approach-icon"><svg class="ico" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg></span>
+              <div>
+                <h2 class="approach-title">Tailored to every client</h2>
+                <p class="approach-desc">No cookie-cutter templates: architecture, delivery scope, timelines, and collaboration format are matched to your goals and current team maturity.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 9. FAQ -->
+          <section id="faq" class="section-block">
+            <h2 class="section-title text-center">Frequently Asked Questions</h2>
+            <div class="faq-list"><details class="glass-card faq-item">
+          <summary><span>Why keep every project in its own repository?</span><span class="faq-chevron"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <p class="faq-answer">Separate repositories mirror real-world ownership — each has its own Git history, MIT license, and GitHub topics (cloud, on-prem, delivery), so teams can audit or adopt any component independently.</p>
+        </details>
+<details class="glass-card faq-item">
+          <summary><span>What kind of engagements do you take on?</span><span class="faq-chevron"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <p class="faq-answer">Architecture design and reviews, AWS &amp; EKS FinOps optimization, on-premises Kubernetes clusters, Zero-Trust edge security, and end-to-end CI/CD &amp; GitOps — available for subcontracting, consulting, and Senior Platform / SRE roles.</p>
+        </details>
+<details class="glass-card faq-item">
+          <summary><span>Can individual blueprints be adopted incrementally?</span><span class="faq-chevron"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <p class="faq-answer">Yes. Each repository stands alone — adopt layered Terraform, DRY Helm charts, Cloudflare Zero Trust, or Ansible hardening without replacing your entire stack.</p>
+        </details>
+<details class="glass-card faq-item">
+          <summary><span>How does subcontracting work and what is the rate?</span><span class="faq-chevron"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <p class="faq-answer">Registered IE in Uzbekistan with formal contracts, completion acts, Didox e-invoicing, NDA, and white-label delivery. Rate starts from $20/hour (fixed milestone or retainer available), onboarding in 1–3 days.</p>
+        </details></div>
+          </section>
+
+          <!-- 10. Contacts CTA -->
+          <section id="devops-contacts" class="section-block">
+            <div class="glass-card-strong cta-card reveal">
+              <div class="cta-inner">
+                <h2 class="section-title text-center">Won a project and need a strong DevOps engineer?</h2>
+                <p class="section-desc">Send your specification or describe the goal — I will estimate timeline and budget within 24 hours.</p>
+                <input id="contact-hp" type="text" name="company_site_ref" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
+                <div class="cta-actions" data-cta-reveal-wrap data-cta-label="Discuss on Telegram">
+                  <button type="button" class="btn-primary" data-reveal-contacts>
+                    <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Discuss on Telegram</span>
+                  </button>
+                </div>
+                <div class="cta-meta">
+                  <p class="cta-author">Nick Zhukov — Senior DevOps Engineer / Infrastructure Architect (7+ years in production)</p>
+                  <div id="contacts-container">
+                    <div class="gate-hint-row">
+                      <span class="gate-hint"><svg class="ico text-accent" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Direct contacts are hidden from scrapers and appear after one click</span></span>
+                      <button type="button" class="gate-reveal-link" data-reveal-contacts>Show Contacts</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="workspace-footer">
+          <div class="footer-left">
+            <p class="footer-copy">© 2025–2027 devops-uz-support</p>
+            <a href="https://github.com/devops-uz-support" target="_blank" rel="noopener noreferrer" class="footer-link">
+              <svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg><span>devops-uz-support</span><svg class="ico" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+            </a>
+            <span class="footer-link"><svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Tashkent (UTC+5)</span></span>
+          </div>
+          <div class="footer-right">
+            <a href="ru/" class="footer-link">Русский</a>
+            <a href="https://github.com/devops-uz-support/devops-uz-support.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="footer-link">MIT License</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

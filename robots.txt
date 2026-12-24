@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devops-uz-support.github.io/sitemap.xml
